@@ -1,0 +1,491 @@
+{
+  "name": "PixBento",
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "ja",
+    "ko",
+    "id",
+    "hi",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "processing": "local",
+  "maxCanvasPixels": 48000000,
+  "maxSide": 16384,
+  "skill": "https://pixbento.com/skills/pixbento/SKILL.md",
+  "download": "https://pixbento.com/skills/pixbento.zip",
+  "tools": [
+    {
+      "id": "image-converter",
+      "name": "Image Converter",
+      "description": "Convert photos to JPG, PNG, WebP, AVIF or ICO in one batch. Choose a format, process the files and download a ZIP.",
+      "url": "https://pixbento.com/image-converter/"
+    },
+    {
+      "id": "compress-image",
+      "name": "Compress Image",
+      "description": "Compress JPG, PNG and WebP images in your browser. Compare the file sizes before downloading one image or a ZIP.",
+      "url": "https://pixbento.com/compress-image/"
+    },
+    {
+      "id": "resize-image",
+      "name": "Resize Image",
+      "description": "Resize images by width, height or percentage. Enter just one dimension to preserve the aspect ratio across a batch.",
+      "url": "https://pixbento.com/resize-image/"
+    },
+    {
+      "id": "crop-image",
+      "name": "Crop Image",
+      "description": "Crop photos by selecting an area or entering pixel coordinates. Preview the rectangle before applying it to a batch.",
+      "url": "https://pixbento.com/crop-image/"
+    },
+    {
+      "id": "image-to-pdf",
+      "name": "Image to PDF",
+      "description": "Combine photos into one PDF in selection order. Each image fills its own page and the PDF is created on your device.",
+      "url": "https://pixbento.com/image-to-pdf/"
+    },
+    {
+      "id": "watermark-image",
+      "name": "Watermark Image",
+      "description": "Watermark multiple photos with the same text. Set the lettering size and color before saving copies.",
+      "url": "https://pixbento.com/watermark-image/"
+    },
+    {
+      "id": "rotate-image",
+      "name": "Rotate Image",
+      "description": "Rotate photos by 90°, 180° or 270° and save the resulting images in a new format if needed.",
+      "url": "https://pixbento.com/rotate-image/"
+    },
+    {
+      "id": "remove-exif",
+      "name": "Remove EXIF",
+      "description": "Remove EXIF metadata including camera and GPS tags by re-encoding photos. Check the exported copies with the EXIF viewer.",
+      "url": "https://pixbento.com/remove-exif/"
+    },
+    {
+      "id": "jpg-to-png",
+      "name": "JPG to PNG",
+      "description": "Batch convert JPG images to PNG. Save a still PNG for editing without another lossy encoding step.",
+      "url": "https://pixbento.com/jpg-to-png/"
+    },
+    {
+      "id": "jpg-to-webp",
+      "name": "JPG to WebP",
+      "description": "Batch convert JPG images to WebP. Set WebP quality for lighter web pages and retain transparent areas when present.",
+      "url": "https://pixbento.com/jpg-to-webp/"
+    },
+    {
+      "id": "jpg-to-avif",
+      "name": "JPG to AVIF",
+      "description": "Batch convert JPG images to AVIF. Adjust AVIF quality for web delivery. Encoding large photos may take longer.",
+      "url": "https://pixbento.com/jpg-to-avif/"
+    },
+    {
+      "id": "jpg-to-ico",
+      "name": "JPG to ICO",
+      "description": "Batch convert JPG images to ICO. Create a 64 × 64 website icon. Use square artwork to avoid stretching.",
+      "url": "https://pixbento.com/jpg-to-ico/"
+    },
+    {
+      "id": "jpg-to-pdf",
+      "name": "JPG to PDF",
+      "description": "Combine JPG files into one PDF. Select images in page order. Each page contains one JPEG image at its own dimensions.",
+      "url": "https://pixbento.com/jpg-to-pdf/"
+    },
+    {
+      "id": "png-to-jpg",
+      "name": "PNG to JPG",
+      "description": "Batch convert PNG images to JPG. Adjust JPEG quality to balance file size and detail. Transparent pixels become white.",
+      "url": "https://pixbento.com/png-to-jpg/"
+    },
+    {
+      "id": "png-to-webp",
+      "name": "PNG to WebP",
+      "description": "Batch convert PNG images to WebP. Set WebP quality for lighter web pages and retain transparent areas when present.",
+      "url": "https://pixbento.com/png-to-webp/"
+    },
+    {
+      "id": "png-to-avif",
+      "name": "PNG to AVIF",
+      "description": "Batch convert PNG images to AVIF. Adjust AVIF quality for web delivery. Encoding large photos may take longer.",
+      "url": "https://pixbento.com/png-to-avif/"
+    },
+    {
+      "id": "png-to-ico",
+      "name": "PNG to ICO",
+      "description": "Batch convert PNG images to ICO. Create a 64 × 64 website icon. Use square artwork to avoid stretching.",
+      "url": "https://pixbento.com/png-to-ico/"
+    },
+    {
+      "id": "png-to-pdf",
+      "name": "PNG to PDF",
+      "description": "Combine PNG files into one PDF. Select images in page order. Each page contains one JPEG image at its own dimensions.",
+      "url": "https://pixbento.com/png-to-pdf/"
+    },
+    {
+      "id": "webp-to-png",
+      "name": "WebP to PNG",
+      "description": "Batch convert WebP images to PNG. Save a still PNG for editing without another lossy encoding step.",
+      "url": "https://pixbento.com/webp-to-png/"
+    },
+    {
+      "id": "webp-to-jpg",
+      "name": "WebP to JPG",
+      "description": "Batch convert WebP images to JPG. Adjust JPEG quality to balance file size and detail. Transparent pixels become white.",
+      "url": "https://pixbento.com/webp-to-jpg/"
+    },
+    {
+      "id": "heic-to-jpg",
+      "name": "HEIC to JPG",
+      "description": "Convert iPhone HEIC photos to JPG. Adjust JPEG quality to balance file size and detail. Transparent pixels become white.",
+      "url": "https://pixbento.com/heic-to-jpg/"
+    },
+    {
+      "id": "heic-to-png",
+      "name": "HEIC to PNG",
+      "description": "Convert iPhone HEIC photos to PNG. Save a still PNG for editing without another lossy encoding step.",
+      "url": "https://pixbento.com/heic-to-png/"
+    },
+    {
+      "id": "heic-to-webp",
+      "name": "HEIC to WebP",
+      "description": "Convert iPhone HEIC photos to WebP. Set WebP quality for lighter web pages and retain transparent areas when present.",
+      "url": "https://pixbento.com/heic-to-webp/"
+    },
+    {
+      "id": "avif-to-jpg",
+      "name": "AVIF to JPG",
+      "description": "Batch convert AVIF images to JPG. Adjust JPEG quality to balance file size and detail. Transparent pixels become white.",
+      "url": "https://pixbento.com/avif-to-jpg/"
+    },
+    {
+      "id": "avif-to-png",
+      "name": "AVIF to PNG",
+      "description": "Batch convert AVIF images to PNG. Save a still PNG for editing without another lossy encoding step.",
+      "url": "https://pixbento.com/avif-to-png/"
+    },
+    {
+      "id": "gif-to-jpg",
+      "name": "GIF to JPG",
+      "description": "Convert a still frame from each GIF to JPG. Adjust JPEG quality to balance file size and detail. Transparent pixels become white.",
+      "url": "https://pixbento.com/gif-to-jpg/"
+    },
+    {
+      "id": "gif-to-png",
+      "name": "GIF to PNG",
+      "description": "Convert a still frame from each GIF to PNG. Save a still PNG for editing without another lossy encoding step.",
+      "url": "https://pixbento.com/gif-to-png/"
+    },
+    {
+      "id": "bmp-to-jpg",
+      "name": "BMP to JPG",
+      "description": "Batch convert BMP images to JPG. Adjust JPEG quality to balance file size and detail. Transparent pixels become white.",
+      "url": "https://pixbento.com/bmp-to-jpg/"
+    },
+    {
+      "id": "bmp-to-png",
+      "name": "BMP to PNG",
+      "description": "Batch convert BMP images to PNG. Save a still PNG for editing without another lossy encoding step.",
+      "url": "https://pixbento.com/bmp-to-png/"
+    },
+    {
+      "id": "tiff-to-jpg",
+      "name": "TIFF to JPG",
+      "description": "Convert the first page of each TIFF to JPG. Adjust JPEG quality to balance file size and detail. Transparent pixels become white.",
+      "url": "https://pixbento.com/tiff-to-jpg/"
+    },
+    {
+      "id": "tiff-to-png",
+      "name": "TIFF to PNG",
+      "description": "Convert the first page of each TIFF to PNG. Save a still PNG for editing without another lossy encoding step.",
+      "url": "https://pixbento.com/tiff-to-png/"
+    },
+    {
+      "id": "svg-to-jpg",
+      "name": "SVG to JPG",
+      "description": "Rasterize SVG artwork to JPG. Adjust JPEG quality to balance file size and detail. Transparent pixels become white.",
+      "url": "https://pixbento.com/svg-to-jpg/"
+    },
+    {
+      "id": "svg-to-png",
+      "name": "SVG to PNG",
+      "description": "Rasterize SVG artwork to PNG. Save a still PNG for editing without another lossy encoding step.",
+      "url": "https://pixbento.com/svg-to-png/"
+    },
+    {
+      "id": "pdf-to-png",
+      "name": "PDF to PNG",
+      "description": "Render each PDF page as a separate PNG image at 1.5× scale. Download pages individually or together in a ZIP.",
+      "url": "https://pixbento.com/pdf-to-png/"
+    },
+    {
+      "id": "pdf-to-jpg",
+      "name": "PDF to JPG",
+      "description": "Render each PDF page as a separate JPG image at 1.5× scale. Download pages individually or together in a ZIP.",
+      "url": "https://pixbento.com/pdf-to-jpg/"
+    },
+    {
+      "id": "compress-jpg",
+      "name": "Compress JPG",
+      "description": "Compress JPG images in bulk. Adjust the quality setting and compare file sizes before saving the smaller copies.",
+      "url": "https://pixbento.com/compress-jpg/"
+    },
+    {
+      "id": "compress-png",
+      "name": "Compress PNG",
+      "description": "Reduce PNG file size by limiting the color palette. Inspect gradients and transparent edges before using the smaller file.",
+      "url": "https://pixbento.com/compress-png/"
+    },
+    {
+      "id": "compress-webp",
+      "name": "Compress WebP",
+      "description": "Compress WebP images in bulk. Adjust the quality setting and compare file sizes before saving the smaller copies.",
+      "url": "https://pixbento.com/compress-webp/"
+    },
+    {
+      "id": "compress-gif",
+      "name": "Compress GIF",
+      "description": "Compress an animated GIF with up to 96 colors per frame. Check gradients and transparency after processing.",
+      "url": "https://pixbento.com/compress-gif/"
+    },
+    {
+      "id": "compress-kb",
+      "name": "Compress KB",
+      "description": "Compress a photo to a JPG under a target such as 20, 50, 100 or 200 KB. Adjust the width if the original dimensions make the limit too small.",
+      "url": "https://pixbento.com/compress-kb/"
+    },
+    {
+      "id": "circle-crop",
+      "name": "Circle Crop",
+      "description": "Crop a photo into a circle and download a PNG with transparent corners for a profile picture.",
+      "url": "https://pixbento.com/circle-crop/"
+    },
+    {
+      "id": "flip",
+      "name": "Flip",
+      "description": "Mirror an image horizontally or vertically. Choose an axis and check any text in the result.",
+      "url": "https://pixbento.com/flip/"
+    },
+    {
+      "id": "rounded",
+      "name": "Rounded Corners",
+      "description": "Round the corners of photos or graphics. Choose PNG to retain transparent corners.",
+      "url": "https://pixbento.com/rounded/"
+    },
+    {
+      "id": "border",
+      "name": "Border",
+      "description": "Add a colored border to an image. Adjust its thickness and choose a color to match your layout.",
+      "url": "https://pixbento.com/border/"
+    },
+    {
+      "id": "stitch",
+      "name": "Stitch",
+      "description": "Join images vertically into a single PNG in the order selected. Use matching widths for a seamless strip.",
+      "url": "https://pixbento.com/stitch/"
+    },
+    {
+      "id": "grid",
+      "name": "Grid",
+      "description": "Split a picture into a 3 × 3 grid of nine PNG tiles. Use dimensions divisible by three for even edges.",
+      "url": "https://pixbento.com/grid/"
+    },
+    {
+      "id": "pixelate",
+      "name": "Pixelate",
+      "description": "Apply a block mosaic to the whole image. Remove sensitive details completely before sharing.",
+      "url": "https://pixbento.com/pixelate/"
+    },
+    {
+      "id": "blur",
+      "name": "Blur",
+      "description": "Blur the entire image to make a soft background. Crop out private information before publishing.",
+      "url": "https://pixbento.com/blur/"
+    },
+    {
+      "id": "grayscale",
+      "name": "Grayscale",
+      "description": "Convert color photos to grayscale while retaining shades of gray for highlights and shadows.",
+      "url": "https://pixbento.com/grayscale/"
+    },
+    {
+      "id": "invert",
+      "name": "Invert",
+      "description": "Invert the colors of a photo to create a digital negative. Invert a batch with one setting.",
+      "url": "https://pixbento.com/invert/"
+    },
+    {
+      "id": "brightness",
+      "name": "Brightness",
+      "description": "Adjust photo brightness as a percentage. Start at 100 for the original level and increase gradually to protect highlights.",
+      "url": "https://pixbento.com/brightness/"
+    },
+    {
+      "id": "contrast",
+      "name": "Contrast",
+      "description": "Adjust image contrast as a percentage. Use values above 100 to emphasize the difference between light and dark.",
+      "url": "https://pixbento.com/contrast/"
+    },
+    {
+      "id": "make-gif",
+      "name": "Make GIF",
+      "description": "Create an animated GIF from multiple images in selection order. Set the delay between frames in milliseconds.",
+      "url": "https://pixbento.com/make-gif/"
+    },
+    {
+      "id": "frames",
+      "name": "Extract frames GIF",
+      "description": "Extract each frame of an animated GIF as a PNG. Download individual frames or save the full sequence as a ZIP.",
+      "url": "https://pixbento.com/frames/"
+    },
+    {
+      "id": "speed",
+      "name": "Speed GIF",
+      "description": "Speed up or slow down a GIF from 0.25× to 4×. Very short frame delays are limited to 20 ms.",
+      "url": "https://pixbento.com/speed/"
+    },
+    {
+      "id": "reverse",
+      "name": "Reverse GIF",
+      "description": "Play a GIF backwards by reversing its frame order. Download the result as a new animated GIF.",
+      "url": "https://pixbento.com/reverse/"
+    },
+    {
+      "id": "picker",
+      "name": "Color picker",
+      "description": "Click a point on an image to read its hexadecimal RGB color, ready to copy into CSS.",
+      "url": "https://pixbento.com/picker/"
+    },
+    {
+      "id": "palette",
+      "name": "Palette",
+      "description": "Extract up to eight representative HEX colors from an image. Use the color picker for an exact pixel.",
+      "url": "https://pixbento.com/palette/"
+    },
+    {
+      "id": "info",
+      "name": "Image info",
+      "description": "Check an image’s pixel dimensions, file type and exact size in bytes before resizing or compressing it.",
+      "url": "https://pixbento.com/info/"
+    },
+    {
+      "id": "ratio",
+      "name": "Ratio",
+      "description": "Calculate the aspect ratio of an image from pixel dimensions. A 1920 × 1080 image has a 16:9 ratio.",
+      "url": "https://pixbento.com/ratio/"
+    },
+    {
+      "id": "units",
+      "name": "Units",
+      "description": "Convert image pixels to centimeters at your chosen DPI. At 300 DPI, 1200 pixels print at 10.16 cm.",
+      "url": "https://pixbento.com/units/"
+    },
+    {
+      "id": "batch",
+      "name": "Batch",
+      "description": "Convert, resize and compress multiple images in one pass. Set an optional watermark and a file size limit for JPG or WebP.",
+      "url": "https://pixbento.com/batch/"
+    },
+    {
+      "id": "add-text",
+      "name": "Text",
+      "description": "Add text to a photo and choose the lettering size and color. Apply the same caption across multiple images.",
+      "url": "https://pixbento.com/add-text/"
+    },
+    {
+      "id": "exif",
+      "name": "EXIF",
+      "description": "Read EXIF camera settings, capture dates and GPS coordinates where available. Missing tags cannot be recovered.",
+      "url": "https://pixbento.com/exif/"
+    },
+    {
+      "id": "favicon",
+      "name": "Favicon",
+      "description": "Make a 64 × 64 ICO favicon from an image. Start with square artwork to avoid stretching your logo.",
+      "url": "https://pixbento.com/favicon/"
+    },
+    {
+      "id": "base64",
+      "name": "IMG to Base64",
+      "description": "Turn a local image into a Base64 data URL and download the text for embedding in HTML or CSS.",
+      "url": "https://pixbento.com/base64/"
+    },
+    {
+      "id": "decode",
+      "name": "Base64 to IMG",
+      "description": "Paste Base64 image data or an image data URL to decode it and save a PNG.",
+      "url": "https://pixbento.com/decode/"
+    },
+    {
+      "id": "resize-gif",
+      "name": "Resize GIF",
+      "description": "Resize every frame in an animated GIF by pixels or percentage. Set only the width to keep the aspect ratio.",
+      "url": "https://pixbento.com/resize-gif/"
+    },
+    {
+      "id": "first-frame",
+      "name": "GIF → PNG (1)",
+      "description": "Save the opening frame of a GIF as a still PNG for a preview or thumbnail.",
+      "url": "https://pixbento.com/first-frame/"
+    },
+    {
+      "id": "passport",
+      "name": "Passport photo",
+      "description": "Center-crop and resize your image to 600 × 600 px for Passport photo. Check the final framing and the current upload requirements.",
+      "url": "https://pixbento.com/passport/"
+    },
+    {
+      "id": "id-photo",
+      "name": "25 × 35 mm",
+      "description": "Center-crop and resize your image to 295 × 413 px for 25 × 35 mm. Check the final framing and the current upload requirements.",
+      "url": "https://pixbento.com/id-photo/"
+    },
+    {
+      "id": "id-photo-2",
+      "name": "35 × 49 mm",
+      "description": "Center-crop and resize your image to 413 × 579 px for 35 × 49 mm. Check the final framing and the current upload requirements.",
+      "url": "https://pixbento.com/id-photo-2/"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "description": "Center-crop and resize your image to 1080 × 1350 px for Instagram Portrait Post. Check the final framing and the current upload requirements.",
+      "url": "https://pixbento.com/instagram/"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "description": "Center-crop and resize your image to 1280 × 720 px for YouTube Thumbnail. Check the final framing and the current upload requirements.",
+      "url": "https://pixbento.com/youtube/"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "description": "Center-crop and resize your image to 820 × 312 px for Facebook Cover. Check the final framing and the current upload requirements.",
+      "url": "https://pixbento.com/facebook/"
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "description": "Center-crop and resize your image to 1584 × 396 px for LinkedIn Banner. Check the final framing and the current upload requirements.",
+      "url": "https://pixbento.com/linkedin/"
+    },
+    {
+      "id": "x-avatar",
+      "name": "X",
+      "description": "Center-crop and resize your image to 400 × 400 px for X Profile Picture. Check the final framing and the current upload requirements.",
+      "url": "https://pixbento.com/x-avatar/"
+    },
+    {
+      "id": "product",
+      "name": "Amazon",
+      "description": "Center-crop and resize your image to 1600 × 1600 px for Amazon Product Image. Check the final framing and the current upload requirements.",
+      "url": "https://pixbento.com/product/"
+    }
+  ]
+}
